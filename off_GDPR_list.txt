@@ -27,6 +27,8 @@ ai.google.dev
 flow.google.com
 labs.google
 labs.google.com
+signaler-pa.googleapis.com
+robinfrontend-pa.googleapis.com
 aisandbox-pa.googleapis.com
 aistudio.google.com
 generativelanguage.googleapis.com
