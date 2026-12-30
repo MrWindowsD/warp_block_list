@@ -32,6 +32,7 @@ robinfrontend-pa.googleapis.com
 aisandbox-pa.googleapis.com
 aistudio.google.com
 generativelanguage.googleapis.com
+cloudcode-pa.googleapis.com
 deepseek.com
 copilot.microsoft.com
 copilot.com
