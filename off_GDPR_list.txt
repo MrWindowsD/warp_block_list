@@ -33,6 +33,15 @@ aisandbox-pa.googleapis.com
 aistudio.google.com
 generativelanguage.googleapis.com
 cloudcode-pa.googleapis.com
+daily-cloudcode-pa.googleapis.com
+aicode.googleapis.com
+alkalicore-pa.clients.google.com
+alkalicore-pa.googleapis.com
+appsgenaiserver-pa.clients.google.com
+appsgenaiserver-pa.clients6.google.com
+appsgenaiserver-pa.googleapis.com
+jetski-webchannel.googleapis.com
+play.googleapis.com
 deepseek.com
 copilot.microsoft.com
 copilot.com
